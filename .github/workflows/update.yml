@@ -7,13 +7,22 @@ on:
   push:
     paths:
       - "sources.txt"
+      - "trusted.txt"
+      - "scripts/build_config.py"
+      - ".github/workflows/update.yml"
 
 permissions:
   contents: write
 
+# 定时任务和手动触发容易撞车，串行化避免 push 冲突
+concurrency:
+  group: tvbox-update
+  cancel-in-progress: false
+
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
 
@@ -21,7 +30,12 @@ jobs:
         with:
           python-version: "3.11"
 
+      - name: Selftest
+        run: python scripts/build_config.py --selftest
+
       - name: Build config
+        id: build
+        continue-on-error: true     # 拒绝写入时仍要把 report.md 提交上去，稍后再让整个 job 变红
         run: python scripts/build_config.py
 
       - name: Commit if changed
@@ -36,12 +50,21 @@ jobs:
             git push
           fi
 
+      - name: Fail if build refused
+        if: steps.build.outcome == 'failure'
+        run: |
+          echo "构建被拒绝或失败，config.json 保持原样，详见 report.md"
+          exit 1
+
       - name: Sync to Gitee
         env:
           GITEE_TOKEN: ${{ secrets.GITEE_TOKEN }}
+        run: python scripts/push_gitee.py
+
+      - name: Report failure summary
+        if: failure()
         run: |
-          if [ -z "$GITEE_TOKEN" ]; then
-            echo "GITEE_TOKEN 未配置，跳过 Gitee 同步（在仓库 Settings → Secrets 里加一个就能自动同步）"
-            exit 0
-          fi
-          python scripts/push_gitee.py
+          echo "### 本次运行失败" >> $GITHUB_STEP_SUMMARY
+          echo "常见原因：" >> $GITHUB_STEP_SUMMARY
+          echo "- 存活源数量骤降，脚本拒绝覆盖 config.json（见 report.md 顶部说明）" >> $GITHUB_STEP_SUMMARY
+          echo "- Gitee token 失效，同步被拒（检查 GITEE_TOKEN 是否过期）" >> $GITHUB_STEP_SUMMARY
