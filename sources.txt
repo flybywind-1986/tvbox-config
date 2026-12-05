@@ -1,8 +1,3 @@
-# 每行一个上游配置地址，格式：  地址 | 备注名
-# 以 # 开头的行会被忽略。脚本会逐个访问，只把"活着"的收进 config.json。
-#
-# 2026-11-13 复核后保留的 9 个（原来的 raw.githubusercontent 两条已换成 qist 自己的国内镜像）
-
 https://9280.kstore.vip/newwex.json | kstore/newwex
 https://raw.liucn.cc/box/m.json | liucn/box
 https://qist.wyfc.qzz.io/jsm.json | qist/jsm
@@ -11,4 +6,8 @@ https://qist.wyfc.qzz.io/fty.json | qist/fty
 https://szyyds.cn/tv/x.json | szyyds/x
 https://cdn.jsdelivr.net/gh/2hacc/TVBox@main/oktv.json | 2hacc/oktv
 http://home.jundie.top:81/top98.json | jundie/top98
-# rebuilt at 2026-11-13 22:24
+https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json | gao/js
+https://raw.githubusercontent.com/qist/tvbox/master/367.json | qist/367
+https://raw.githubusercontent.com/cluntop/tvbox/main/box.json | cluntop/box
+https://raw.githubusercontent.com/cluntop/tvbox/main/fun.json | cluntop/fun
+https://raw.githubusercontent.com/qist/tvbox/master/XYQ.json | qist/XYQ
