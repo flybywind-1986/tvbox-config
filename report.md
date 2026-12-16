@@ -1,8 +1,8 @@
 # 源存活报告
 
-更新时间：2026-12-16 17:01:43 UTC
+更新时间：2026-12-16 23:57:18 UTC
 
-可用：**14** 条，失效：**0** 条。
+可用：**13** 条，失效：**1** 条。
 
 ## 可用
 
@@ -18,8 +18,7 @@
 | jundie/top98 | 24 | http://home.jundie.top:81/top98.json |
 | gao/js | 298 | https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js.json |
 | qist/367 | 106 | https://cdn.jsdelivr.net/gh/qist/tvbox@master/367.json |
-| cluntop/box | 100 | https://cdn.jsdelivr.net/gh/cluntop/tvbox@main/box.json |
-| cluntop/fun | 87 | https://cdn.jsdelivr.net/gh/cluntop/tvbox@main/fun.json |
+| cluntop/box | 99 | https://cdn.jsdelivr.net/gh/cluntop/tvbox@main/box.json |
 | qist/XYQ | 49 | https://cdn.jsdelivr.net/gh/qist/tvbox@master/XYQ.json |
 | cxkjg/tvbox | ? | https://ys.cxkjg.cn/api/provide/tvbox |
 
@@ -27,4 +26,4 @@
 
 | 名称 | 原因 | 地址 |
 |---|---|---|
-| — | 无 | — |
+| cluntop/fun | Expecting property name enclosed in double quotes: line 193 column 3 (char 3464) | https://cdn.jsdelivr.net/gh/cluntop/tvbox@main/fun.json |
