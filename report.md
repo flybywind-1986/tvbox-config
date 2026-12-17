@@ -1,6 +1,6 @@
 # 源存活报告
 
-更新时间：2026-12-17 05:39:19 UTC
+更新时间：2026-12-17 12:50:55 UTC
 
 可用：**13** 条，失效：**1** 条。
 
@@ -18,7 +18,7 @@
 | jundie/top98 | 24 | http://home.jundie.top:81/top98.json |
 | gao/js | 298 | https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js.json |
 | qist/367 | 106 | https://cdn.jsdelivr.net/gh/qist/tvbox@master/367.json |
-| cluntop/box | 99 | https://cdn.jsdelivr.net/gh/cluntop/tvbox@main/box.json |
+| cluntop/box | 111 | https://cdn.jsdelivr.net/gh/cluntop/tvbox@main/box.json |
 | qist/XYQ | 49 | https://cdn.jsdelivr.net/gh/qist/tvbox@master/XYQ.json |
 | cxkjg/tvbox | ? | https://ys.cxkjg.cn/api/provide/tvbox |
 
