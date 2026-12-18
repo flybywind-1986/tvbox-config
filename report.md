@@ -1,8 +1,8 @@
 # 源存活报告
 
-更新时间：2026-12-18 12:30:26 UTC
+更新时间：2026-12-18 21:51:42 UTC
 
-可用：**13** 条，失效：**1** 条。
+可用：**14** 条，失效：**0** 条。
 
 ## 可用
 
@@ -19,6 +19,7 @@
 | gao/js | 298 | https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js.json |
 | qist/367 | 106 | https://cdn.jsdelivr.net/gh/qist/tvbox@master/367.json |
 | cluntop/box | 111 | https://cdn.jsdelivr.net/gh/cluntop/tvbox@main/box.json |
+| cluntop/fun | 87 | https://cdn.jsdelivr.net/gh/cluntop/tvbox@main/fun.json |
 | qist/XYQ | 49 | https://cdn.jsdelivr.net/gh/qist/tvbox@master/XYQ.json |
 | cxkjg/tvbox | ? | https://ys.cxkjg.cn/api/provide/tvbox |
 
@@ -26,4 +27,4 @@
 
 | 名称 | 原因 | 地址 |
 |---|---|---|
-| cluntop/fun | HTTP Error 403: Forbidden | https://cdn.jsdelivr.net/gh/cluntop/tvbox@main/fun.json |
+| — | 无 | — |
