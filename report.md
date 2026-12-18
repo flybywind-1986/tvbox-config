@@ -1,8 +1,8 @@
 # 源存活报告
 
-更新时间：2026-12-17 21:58:22 UTC
+更新时间：2026-12-18 05:04:55 UTC
 
-可用：**13** 条，失效：**1** 条。
+可用：**14** 条，失效：**0** 条。
 
 ## 可用
 
@@ -10,14 +10,15 @@
 |---|---|---|
 | kstore/newwex | 97 | https://9280.kstore.vip/newwex.json |
 | liucn/box | 234 | https://raw.liucn.cc/box/m.json |
-| qist/jsm | 152 | https://qist.wyfc.qzz.io/jsm.json |
+| qist/jsm | 153 | https://qist.wyfc.qzz.io/jsm.json |
 | qist/xiaosa | 111 | https://qist.wyfc.qzz.io/xiaosa/api.json |
-| qist/fty | 50 | https://qist.wyfc.qzz.io/fty.json |
+| qist/fty | 49 | https://qist.wyfc.qzz.io/fty.json |
 | szyyds/x | 62 | https://szyyds.cn/tv/x.json |
 | 2hacc/oktv | 41 | https://cdn.jsdelivr.net/gh/2hacc/TVBox@main/oktv.json |
 | jundie/top98 | 24 | http://home.jundie.top:81/top98.json |
 | gao/js | 298 | https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js.json |
 | qist/367 | 106 | https://cdn.jsdelivr.net/gh/qist/tvbox@master/367.json |
+| cluntop/box | 111 | https://cdn.jsdelivr.net/gh/cluntop/tvbox@main/box.json |
 | cluntop/fun | 87 | https://cdn.jsdelivr.net/gh/cluntop/tvbox@main/fun.json |
 | qist/XYQ | 49 | https://cdn.jsdelivr.net/gh/qist/tvbox@master/XYQ.json |
 | cxkjg/tvbox | ? | https://ys.cxkjg.cn/api/provide/tvbox |
@@ -26,4 +27,4 @@
 
 | 名称 | 原因 | 地址 |
 |---|---|---|
-| cluntop/box | HTTP Error 403: Forbidden | https://cdn.jsdelivr.net/gh/cluntop/tvbox@main/box.json |
+| — | 无 | — |
