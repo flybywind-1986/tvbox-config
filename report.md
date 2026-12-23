@@ -1,6 +1,6 @@
 # 源存活报告
 
-更新时间：2026-12-23 13:35:05 UTC
+更新时间：2026-12-23 22:49:53 UTC
 
 可用：**14** 条，失效：**0** 条。
 
@@ -8,7 +8,7 @@
 
 | 名称 | 站点数 | 地址 |
 |---|---|---|
-| kstore/newwex | 98 | https://9280.kstore.vip/newwex.json |
+| kstore/newwex | 99 | https://9280.kstore.vip/newwex.json |
 | liucn/box | 234 | https://raw.liucn.cc/box/m.json |
 | qist/jsm | 152 | https://qist.wyfc.qzz.io/jsm.json |
 | qist/xiaosa | 110 | https://qist.wyfc.qzz.io/xiaosa/api.json |
