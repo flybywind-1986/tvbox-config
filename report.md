@@ -1,6 +1,6 @@
 # 源存活报告
 
-更新时间：2026-12-24 22:45:19 UTC
+更新时间：2026-12-25 05:46:31 UTC
 
 可用：**13** 条，失效：**1** 条。
 
@@ -26,4 +26,4 @@
 
 | 名称 | 原因 | 地址 |
 |---|---|---|
-| jundie/top98 | HTTP Error 500: Internal Server Error | http://home.jundie.top:81/top98.json |
+| jundie/top98 | <urlopen error timed out> | http://home.jundie.top:81/top98.json |
