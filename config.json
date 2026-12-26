@@ -30,6 +30,10 @@
       "name": "2hacc/oktv"
     },
     {
+      "url": "http://home.jundie.top:81/top98.json",
+      "name": "jundie/top98"
+    },
+    {
       "url": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js.json",
       "name": "gao/js"
     },

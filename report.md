@@ -1,8 +1,8 @@
 # 源存活报告
 
-更新时间：2026-12-26 05:40:37 UTC
+更新时间：2026-12-26 12:50:43 UTC
 
-可用：**13** 条，失效：**1** 条。
+可用：**14** 条，失效：**0** 条。
 
 ## 可用
 
@@ -15,6 +15,7 @@
 | qist/fty | 49 | https://qist.wyfc.qzz.io/fty.json |
 | szyyds/x | 62 | https://szyyds.cn/tv/x.json |
 | 2hacc/oktv | 41 | https://cdn.jsdelivr.net/gh/2hacc/TVBox@main/oktv.json |
+| jundie/top98 | 24 | http://home.jundie.top:81/top98.json |
 | gao/js | 298 | https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/js.json |
 | qist/367 | 106 | https://cdn.jsdelivr.net/gh/qist/tvbox@master/367.json |
 | cluntop/box | 110 | https://cdn.jsdelivr.net/gh/cluntop/tvbox@main/box.json |
@@ -26,4 +27,4 @@
 
 | 名称 | 原因 | 地址 |
 |---|---|---|
-| jundie/top98 | <urlopen error timed out> | http://home.jundie.top:81/top98.json |
+| — | 无 | — |
