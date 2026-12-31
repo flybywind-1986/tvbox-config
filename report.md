@@ -1,6 +1,6 @@
 # 源存活报告
 
-更新时间：2026-12-30 23:48:43 UTC
+更新时间：2026-12-31 06:01:44 UTC
 
 可用：**14** 条，失效：**0** 条。
 
@@ -10,7 +10,7 @@
 |---|---|---|
 | kstore/newwex | 99 | https://9280.kstore.vip/newwex.json |
 | liucn/box | 234 | https://raw.liucn.cc/box/m.json |
-| qist/jsm | 153 | https://qist.wyfc.qzz.io/jsm.json |
+| qist/jsm | 158 | https://qist.wyfc.qzz.io/jsm.json |
 | qist/xiaosa | 111 | https://qist.wyfc.qzz.io/xiaosa/api.json |
 | qist/fty | 49 | https://qist.wyfc.qzz.io/fty.json |
 | szyyds/x | 62 | https://szyyds.cn/tv/x.json |
